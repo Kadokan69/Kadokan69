@@ -36,24 +36,11 @@
 
 ---
 
-## 📊 Статистика GitHub
 
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kadokan69&show_icons=true&theme=radical&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kadokan69&layout=compact&theme=radical&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Kadokan69&theme=radical&hide_border=true" alt="GitHub Streak" />
-</div>
-
-
----
 
 ## 🎯 О себе
 
-> **Frontend-разработчик**, специализируюсь на создании современных, производительных и пользовательских веб-приложений.
+**Frontend-разработчик**, специализируюсь на создании современных, производительных и пользовательских веб-приложений.
 
 ### 💡 Ключевые направления:
 

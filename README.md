@@ -1,10 +1,9 @@
 <h1 align="center">Привет, меня зовут Андрей! 👋</h1>
 
 <div align="center">
- <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=34&duration=2500&pause=800&color=7FCFFF&background=6231FF00&center=true&width=435&lines=Frontend+Developer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=34&pause=800&color=7FCFFF&background=6231FF00&center=true&repeat=false&width=435&lines=Frontend+Developer" alt="Typing SVG" />
 </div>
 
----
 
 ## 🛠️ Технологический стек
 
